@@ -1,8 +1,8 @@
 # Bot quét ví Hyperliquid cho bản đồ thanh lý của rononcrypto.com.
 # Chạy ở kho công khai này (phút Actions miễn phí), ghi kết quả sang kho site bằng secret WEB_REPO_TOKEN.
 # Mỗi giờ: mọi ví đang có vị thế BTC/ETH + 1/4 số ví còn lại, xoay vòng 4 phần (~8 phút).
-# Lịch schedule bên dưới nổ 2 lần mỗi giờ và tự bỏ qua khi số liệu mới hơn 40 phút, nên thực tế quét mỗi giờ một lượt
-# kể cả khi GitHub bỏ lỡ một lần nổ. Tác vụ hẹn giờ của Claude có thể gọi thêm workflow_dispatch với auto=true.
+# Bộ hẹn giờ chính: tác vụ định kỳ của Claude "RonOnCrypto: gọi bot quét ví (kho data)" gọi workflow_dispatch với auto=true, phút 36 mỗi giờ.
+# Lịch schedule bên dưới là dự phòng (08/12/2026 chưa thấy GitHub nổ lần nào), tự bỏ qua khi số liệu mới hơn 40 phút.
 # Site chỉ build lại 3 giờ/lần: commit giữa chừng có [CF-Pages-Skip].
 name: Ban do thanh ly
 on:
