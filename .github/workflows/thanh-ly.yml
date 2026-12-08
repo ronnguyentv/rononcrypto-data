@@ -1,12 +1,13 @@
 # Bot quét ví Hyperliquid cho bản đồ thanh lý của rononcrypto.com.
 # Chạy ở kho công khai này (phút Actions miễn phí), ghi kết quả sang kho site bằng secret WEB_REPO_TOKEN.
 # Mỗi giờ: mọi ví đang có vị thế BTC/ETH + 1/4 số ví còn lại, xoay vòng 4 phần (~8 phút).
-# Bộ hẹn giờ chính gọi workflow_dispatch với auto=true; lịch schedule bên dưới là dự phòng và tự bỏ qua khi số liệu còn mới.
+# Lịch schedule bên dưới nổ 2 lần mỗi giờ và tự bỏ qua khi số liệu mới hơn 50 phút, nên thực tế quét mỗi giờ một lượt
+# kể cả khi GitHub bỏ lỡ một lần nổ. Tác vụ hẹn giờ của Claude có thể gọi thêm workflow_dispatch với auto=true.
 # Site chỉ build lại 3 giờ/lần: commit giữa chừng có [CF-Pages-Skip].
 name: Ban do thanh ly
 on:
   schedule:
-    - cron: '41 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
     inputs:
       full: { description: 'Quét toàn bộ ví trong một lần', type: boolean, default: false }
@@ -38,7 +39,7 @@ jobs:
         run: |
           if [ "$EVENT" = "schedule" ]; then
             AGE=$(node -e "console.log(Math.round((Date.now()-Date.parse(require('./web/src/data/liq.json').at))/60000))")
-            if [ "$AGE" -lt 75 ]; then echo "Số liệu mới $AGE phút, bỏ qua lượt dự phòng."; exit 0; fi
+            if [ "$AGE" -lt 50 ]; then echo "Số liệu mới $AGE phút, bỏ qua lượt này."; echo "SKIP=1" >> "$GITHUB_ENV"; exit 0; fi
           fi
           if [ "$FULL" = "true" ]; then node scripts/snapshot-liq.mjs --full; else node scripts/snapshot-liq.mjs; fi
       - name: Commit
