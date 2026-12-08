@@ -1,0 +1,59 @@
+# Bot quét ví Hyperliquid cho bản đồ thanh lý của rononcrypto.com.
+# Chạy ở kho công khai này (phút Actions miễn phí), ghi kết quả sang kho site bằng secret WEB_REPO_TOKEN.
+# Mỗi giờ: mọi ví đang có vị thế BTC/ETH + 1/4 số ví còn lại, xoay vòng 4 phần (~8 phút).
+# Bộ hẹn giờ chính gọi workflow_dispatch với auto=true; lịch schedule bên dưới là dự phòng và tự bỏ qua khi số liệu còn mới.
+# Site chỉ build lại 3 giờ/lần: commit giữa chừng có [CF-Pages-Skip].
+name: Ban do thanh ly
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+    inputs:
+      full: { description: 'Quét toàn bộ ví trong một lần', type: boolean, default: false }
+      auto: { description: 'Gọi từ bộ hẹn giờ (chỉ build site 3 giờ/lần)', type: boolean, default: false }
+permissions:
+  contents: read
+concurrency: { group: scan, cancel-in-progress: false }
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ronnguyentv/rononcrypto-web
+          token: ${{ secrets.WEB_REPO_TOKEN }}
+          path: web
+          sparse-checkout: |
+            src/data
+            public/data
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Scan
+        env:
+          WEB_DIR: web
+          EVENT: ${{ github.event_name }}
+          FULL: ${{ inputs.full }}
+        run: |
+          if [ "$EVENT" = "schedule" ]; then
+            AGE=$(node -e "console.log(Math.round((Date.now()-Date.parse(require('./web/src/data/liq.json').at))/60000))")
+            if [ "$AGE" -lt 75 ]; then echo "Số liệu mới $AGE phút, bỏ qua lượt dự phòng."; exit 0; fi
+          fi
+          if [ "$FULL" = "true" ]; then node scripts/snapshot-liq.mjs --full; else node scripts/snapshot-liq.mjs; fi
+      - name: Commit
+        working-directory: web
+        env:
+          EVENT: ${{ github.event_name }}
+          AUTO: ${{ inputs.auto }}
+        run: |
+          H=$(date -u +%-H)
+          git config user.name "rononcrypto-bot"
+          git config user.email "rononcrypto@gmail.com"
+          git add src/data/liq.json src/data/liq-wallets.json public/data/liq-heat.json
+          git diff --cached --quiet && exit 0
+          MSG="Bản đồ thanh lý $(date -u +%FT%H:%M)"
+          if [ "$EVENT" = "schedule" ] || [ "$AUTO" = "true" ]; then if [ $((H % 3)) -ne 0 ]; then MSG="$MSG [CF-Pages-Skip]"; fi; fi
+          git commit -m "$MSG"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
