@@ -4,5 +4,12 @@
   "publish_at": "2026-12-09T10:30:00Z",
   "approved": true,
   "media": [],
-  "approved_note": "Rôn trả lời \"đăng\" lúc 11:50 VN 09/12/2026"
+  "approved_note": "Rôn trả lời \"đăng\" lúc 11:50 VN 09/12/2026",
+  "result": {
+    "id": "614931561701762_122209025180827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-09T10:30:00Z",
+    "at": "2026-12-09T04:51:46.149Z"
+  }
 }
