@@ -8,5 +8,12 @@
   "media": [
     "rononcrypto-fed-p1.jpg",
     "rononcrypto-fed-p2.jpg"
-  ]
+  ],
+  "result": {
+    "id": "614931561701762_122209023974827930",
+    "kind": "post",
+    "scheduled": false,
+    "publish_at": "2026-12-09T04:30:25.966Z",
+    "at": "2026-12-09T04:30:25.966Z"
+  }
 }
