@@ -1,9 +1,10 @@
 // Đăng bài lên trang Facebook Rononcrypto qua Graph API (chạy trong GitHub Actions, không cần máy của Rôn).
 // Hàng chờ nằm ở nhánh fb-media: queue/<thư mục>/post.json + file ảnh/video.
-// post.json: { "type": "reel" | "photos", "caption": "...", "comment": "...", "publish_at": "2026-12-09T13:30:00Z",
+// post.json: { "type": "reel" | "photos" | "text", "caption": "...", "comment": "...", "publish_at": "2026-12-09T13:30:00Z",
 //              "approved": true, "media": ["clip.mp4"] hoặc ["a.jpg","b.jpg"], "thumb": "thumb.jpg" (reel, tuỳ chọn) }
 // Chỉ đăng thư mục có "approved": true (Claude đặt sau khi Rôn trả lời "đăng").
 //   node scripts/post-fb.mjs publish queue/2026-12-09-fed   → tải lên và hẹn giờ (hoặc đăng ngay nếu giờ đã gần/qua)
+//   node scripts/post-fb.mjs publish-day 2026-12-10          → đăng/hẹn giờ mọi bài đã duyệt trong queue/2026-12-10-*
 //   node scripts/post-fb.mjs comments                        → bình luận link đầu cho các bài đã lên mà chưa có bình luận
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -37,11 +38,10 @@ if (page?.access_token) TOKEN = page.access_token;
 else page = await get('me?fields=id,name');  // mã đã là mã trang
 console.log('Trang:', page.name, page.id);
 
-if (mode === 'publish') {
-  const dir = join(ROOT, rel);
+async function publishDir(dir) {
   const p = JSON.parse(await readFile(join(dir, 'post.json'), 'utf8'));
-  if (!p.approved) { console.error('Bài chưa được duyệt, không đăng.'); process.exit(1); }
-  if (p.result?.id) { console.log('Bài đã đăng trước đó:', p.result.id); process.exit(0); }
+  if (!p.approved) { console.log('Bài chưa được duyệt, bỏ qua:', dir); return; }
+  if (p.result?.id) { console.log('Bài đã đăng trước đó:', p.result.id); return; }
   const at = Math.floor(Date.parse(p.publish_at) / 1000);
   const now = Math.floor(Date.now() / 1000);
   const schedule = at - now > 15 * 60;  // Facebook yêu cầu hẹn giờ cách ít nhất 10 phút
@@ -71,10 +71,22 @@ if (mode === 'publish') {
       catch (e) { console.warn('Không đặt được ảnh bìa:', e.message); }
     }
     result = { id: start.video_id, kind: 'video' };
+  } else if (p.type === 'text') {
+    const params = { message: p.caption };
+    if (schedule) { params.published = 'false'; params.scheduled_publish_time = String(at); }
+    const post = await api(`${page.id}/feed`, params);
+    result = { id: post.id, kind: 'post' };
   } else throw new Error('type không hợp lệ: ' + p.type);
   p.result = { ...result, scheduled: schedule, publish_at: schedule ? p.publish_at : new Date().toISOString(), at: new Date().toISOString() };
   await writeFile(join(dir, 'post.json'), JSON.stringify(p, null, 2) + '\n');
-  console.log(schedule ? 'Đã hẹn giờ' : 'Đã đăng', p.result);
+  console.log(schedule ? 'Đã hẹn giờ' : 'Đã đăng', dir, p.result);
+}
+if (mode === 'publish') await publishDir(join(ROOT, rel));
+if (mode === 'publish-day') {
+  const q = join(ROOT, 'queue');
+  for (const d of (await readdir(q)).filter((x) => x.startsWith(rel)).sort()) {
+    try { await publishDir(join(q, d)); } catch (e) { console.error('Lỗi', d, e.message); process.exitCode = 1; }
+  }
 }
 
 if (mode === 'comments') {

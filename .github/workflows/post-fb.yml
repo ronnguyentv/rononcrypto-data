@@ -6,8 +6,8 @@ name: Dang Facebook
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: 'publish hoặc comments', type: string, default: comments }
-      dir: { description: 'Thư mục bài, ví dụ queue/2026-12-09-fed (chỉ cho publish)', type: string, default: '' }
+      mode: { description: 'publish, publish-day hoặc comments', type: string, default: comments }
+      dir: { description: 'publish: queue/<thư mục>; publish-day: ngày YYYY-MM-DD', type: string, default: '' }
 permissions:
   contents: write
 concurrency: { group: fb-post, cancel-in-progress: false }
