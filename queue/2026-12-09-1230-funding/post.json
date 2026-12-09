@@ -2,10 +2,11 @@
   "type": "photos",
   "caption": "Funding check before tonight's Fed decision: how crowded are Hyperliquid perps?\n\n107 of 179 perpetuals have positive funding, so longs pay shorts on most of the board. BTC sits at +0.0004% per hour (+0.0029% per 8h), under the 0.01% per 8h base rate. ETH is negative at −0.0015% per hour, meaning ETH shorts are paying longs. Lowest rate on the board: APE at −0.0861% per hour.\n\nSlide 2: a $10,000 BTC long held 24 hours at the current rate pays about $0.88 in funding. Slide 3: what each column means and how Hyperliquid calculates funding.\n\nInformation, not investment advice.\n\n#Bitcoin #Ethereum #Hyperliquid #FundingRate #CryptoTrading",
   "publish_at": "2026-12-09T05:30:00Z",
-  "approved": false,
+  "approved": true,
   "media": [
     "funding-1.jpg",
     "funding-2.jpg",
     "funding-3.jpg"
-  ]
+  ],
+  "approved_note": "Rôn trả lời \"đăng\" lúc 11:50 VN 09/12/2026"
 }
