@@ -1,0 +1,39 @@
+# Đăng bài Facebook cho trang Rononcrypto qua Graph API, chạy trên cloud (máy của Rôn tắt cũng được).
+# Hàng chờ ở nhánh fb-media, thư mục queue/<tên>/post.json. Chỉ đăng bài có "approved": true.
+# publish: tải lên và hẹn giờ trên Facebook (Facebook tự đăng đúng giờ). comments: bình luận link đầu cho bài đã lên.
+# Tác vụ hẹn giờ "gọi bot quét ví (kho data)" gọi chế độ comments mỗi giờ.
+name: Dang Facebook
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'publish hoặc comments', type: string, default: comments }
+      dir: { description: 'Thư mục bài, ví dụ queue/2026-12-09-fed (chỉ cho publish)', type: string, default: '' }
+permissions:
+  contents: write
+concurrency: { group: fb-post, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: fb-media, path: media }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Post
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          MODE: ${{ inputs.mode }}
+          DIR: ${{ inputs.dir }}
+        run: node scripts/post-fb.mjs "$MODE" "$DIR"
+      - name: Save result
+        working-directory: media
+        run: |
+          git config user.name "rononcrypto-bot"
+          git config user.email "rononcrypto@gmail.com"
+          git add -A queue
+          git diff --cached --quiet && exit 0
+          git commit -m "Kết quả đăng Facebook $(date -u +%FT%H:%M)"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
