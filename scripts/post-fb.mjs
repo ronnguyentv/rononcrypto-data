@@ -9,7 +9,7 @@ import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const G = 'https://graph.facebook.com/v21.0';
-const TOKEN = process.env.FB_PAGE_TOKEN;
+let TOKEN = process.env.FB_PAGE_TOKEN;
 const ROOT = process.env.QUEUE_ROOT || 'media';
 if (!TOKEN) { console.error('Thiếu secret FB_PAGE_TOKEN'); process.exit(process.argv[2] === 'comments' ? 0 : 1); }
 
@@ -26,7 +26,15 @@ const get = async (path) => { const r = await fetch(`${G}/${path}${path.includes
 const file = async (dir, name, type) => new Blob([await readFile(join(dir, name))], { type });
 
 const [mode, rel] = process.argv.slice(2);
-const page = await get('me?fields=id,name');
+// Mã của người dùng hệ thống là mã người dùng: đổi sang mã của trang Rononcrypto qua me/accounts.
+const PAGE_ID = process.env.FB_PAGE_ID || '614931561701762';
+let page;
+try {
+  const acc = await get('me/accounts?fields=id,name,access_token&limit=100');
+  page = acc.data.find((x) => x.id === PAGE_ID) || acc.data.find((x) => /rononcrypto/i.test(x.name));
+} catch (e) { console.warn('me/accounts:', e.message); }
+if (page?.access_token) TOKEN = page.access_token;
+else page = await get('me?fields=id,name');  // mã đã là mã trang
 console.log('Trang:', page.name, page.id);
 
 if (mode === 'publish') {
