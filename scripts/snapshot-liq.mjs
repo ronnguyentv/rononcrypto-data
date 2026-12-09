@@ -144,5 +144,7 @@ await writeFile(PUB('liq-heat.json'), JSON.stringify(heat));
 console.log('saved; heat rows', heat.coins.ETH.rows.length, 'holders', holders.size);
 
 // 6. Cá voi gom hàng: thay đổi vị thế ròng BTC/ETH theo nhóm cỡ tài khoản (xem scripts/whales.mjs)
-const { updateWhales } = await import('./whales.mjs');
-await updateWhales({ seen, mark, at, pubFile: PUB('whales.json'), stateFile: resolve(process.env.STATE_DIR || 'state', 'whales-state.json') });
+try {
+  const { updateWhales } = await import('./whales.mjs');
+  await updateWhales({ seen, mark, at, pubFile: PUB('whales.json'), stateFile: resolve(process.env.STATE_DIR || 'state', 'whales-state.json') });
+} catch (e) { console.error('whales lỗi (bản đồ thanh lý vẫn lưu):', e.message); }
