@@ -2,9 +2,10 @@
   "type": "reel",
   "caption": "$6.9B of long positions were liquidated across crypto in the week to Dec 5 (Crypto Briefing). On Hyperliquid, BTC went from 61,000 to under 41,000, straight through the liquidation bands on the heatmap.\n\nThe position size calculator starts from the loss you accept: $1,000 account, 1% risk, stop 1% below entry → $909.53 position and a $10.00 loss if the stop hits, with the estimated liquidation at 10x near 43,016. The Fed announces its rate decision today at 2:00 PM ET.\n\nInformation, not investment advice.\n\n#Bitcoin #RiskManagement #Hyperliquid #CryptoTrading #FOMC",
   "publish_at": "2026-12-09T13:30:00Z",
-  "approved": false,
+  "approved": true,
   "media": [
     "rononcrypto-clip-2026-12-09.mp4"
   ],
-  "thumb": "rononcrypto-thumb-2026-12-09.jpg"
+  "thumb": "rononcrypto-thumb-2026-12-09.jpg",
+  "approved_note": "Rôn trả lời \"đăng\" lúc 14:16 VN 09/12/2026"
 }
