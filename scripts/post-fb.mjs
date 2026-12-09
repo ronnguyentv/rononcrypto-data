@@ -11,7 +11,7 @@ import { join } from 'node:path';
 const G = 'https://graph.facebook.com/v21.0';
 const TOKEN = process.env.FB_PAGE_TOKEN;
 const ROOT = process.env.QUEUE_ROOT || 'media';
-if (!TOKEN) { console.error('Thiếu secret FB_PAGE_TOKEN'); process.exit(1); }
+if (!TOKEN) { console.error('Thiếu secret FB_PAGE_TOKEN'); process.exit(process.argv[2] === 'comments' ? 0 : 1); }
 
 async function api(path, params = {}, method = 'POST') {
   const body = new FormData();
