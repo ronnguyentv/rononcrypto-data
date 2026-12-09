@@ -1,6 +1,6 @@
 // Bản đồ thanh lý Hyperliquid cho rononcrypto.com: quét vị thế BTC/ETH của các ví có tài sản > 100.000 USD
 // (leaderboard công khai), gom theo mức giá thanh lý. Kết quả ghi vào kho site (thư mục WEB_DIR):
-// src/data/liq.json, src/data/liq-wallets.json, public/data/liq-heat.json.
+// src/data/liq.json, src/data/liq-wallets.json, public/data/liq-heat.json, public/data/whales.json (trang cá voi gom hàng).
 //   node scripts/snapshot-liq.mjs         → mỗi giờ: mọi ví đang có vị thế BTC/ETH + 1/4 số ví còn lại (xoay vòng 4 phần,
 //                                           nên ví mới mở vị thế được bắt trong tối đa 4 giờ)
 //   node scripts/snapshot-liq.mjs --full  → quét toàn bộ ví trong một lần (~21 phút), dùng khi cần dựng lại danh sách
@@ -58,6 +58,7 @@ meta.universe.forEach((u, i) => { if (COINS[u.name]) { mark[u.name] = Number(ctx
 // 3. Vị thế từng ví
 const pos = { BTC: [], ETH: [] };
 const holders = new Set(), knownSet = new Set(known);
+const seen = {};  // ví đã đọc được lượt này: [accountValue, szi BTC, szi ETH] cho trang cá voi gom hàng
 let done = 0, failed = 0;
 const queue = [...addrs];
 await Promise.all(Array.from({ length: CONC }, async () => {
@@ -65,6 +66,11 @@ await Promise.all(Array.from({ length: CONC }, async () => {
     const user = queue.shift();
     const d = await info({ type: 'clearinghouseState', user });
     if (!d) { failed++; if (knownSet.has(user)) holders.add(user); continue; }
+    const w = [Number(d.marginSummary?.accountValue || 0), 0, 0];
+    for (const { position: p } of d.assetPositions || []) {
+      if (p.coin === 'BTC') w[1] = Number(p.szi); else if (p.coin === 'ETH') w[2] = Number(p.szi);
+    }
+    seen[user] = w;
     for (const { position: p } of d.assetPositions || []) {
       if (!COINS[p.coin]) continue;
       holders.add(user);
@@ -136,3 +142,7 @@ for (const c of Object.keys(COINS)) {
 heat.at = at;
 await writeFile(PUB('liq-heat.json'), JSON.stringify(heat));
 console.log('saved; heat rows', heat.coins.ETH.rows.length, 'holders', holders.size);
+
+// 6. Cá voi gom hàng: thay đổi vị thế ròng BTC/ETH theo nhóm cỡ tài khoản (xem scripts/whales.mjs)
+const { updateWhales } = await import('./whales.mjs');
+await updateWhales({ seen, mark, at, pubFile: PUB('whales.json'), stateFile: resolve(process.env.STATE_DIR || 'state', 'whales-state.json') });

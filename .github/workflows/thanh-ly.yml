@@ -3,6 +3,7 @@
 # Mỗi giờ: mọi ví đang có vị thế BTC/ETH + 1/4 số ví còn lại, xoay vòng 4 phần (~8 phút).
 # Bộ hẹn giờ chính: tác vụ định kỳ của Claude "RonOnCrypto: gọi bot quét ví (kho data)" gọi workflow_dispatch với auto=true, phút 36 mỗi giờ.
 # Lịch schedule bên dưới là dự phòng (08/12/2026 chưa thấy GitHub nổ lần nào), tự bỏ qua khi số liệu mới hơn 40 phút.
+# Trang cá voi gom hàng: scripts/whales.mjs, trạng thái từng ví ở nhánh state, kết quả public/data/whales.json của kho site.
 # Site chỉ build lại 3 giờ/lần: commit giữa chừng có [CF-Pages-Skip].
 name: Ban do thanh ly
 on:
@@ -13,7 +14,7 @@ on:
       full: { description: 'Quét toàn bộ ví trong một lần', type: boolean, default: false }
       auto: { description: 'Gọi từ bộ hẹn giờ (chỉ build site 3 giờ/lần)', type: boolean, default: false }
 permissions:
-  contents: read
+  contents: write
 concurrency: { group: scan, cancel-in-progress: false }
 jobs:
   snapshot:
@@ -29,11 +30,14 @@ jobs:
           sparse-checkout: |
             src/data
             public/data
+      - uses: actions/checkout@v4
+        with: { ref: state, path: state }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Scan
         env:
           WEB_DIR: web
+          STATE_DIR: state
           EVENT: ${{ github.event_name }}
           FULL: ${{ inputs.full }}
         run: |
@@ -51,10 +55,21 @@ jobs:
           H=$(date -u +%-H)
           git config user.name "rononcrypto-bot"
           git config user.email "rononcrypto@gmail.com"
-          git add src/data/liq.json src/data/liq-wallets.json public/data/liq-heat.json
+          git add src/data/liq.json src/data/liq-wallets.json public/data/liq-heat.json public/data/whales.json
           git diff --cached --quiet && exit 0
           MSG="Bản đồ thanh lý $(date -u +%FT%H:%M)"
           if [ "$EVENT" = "schedule" ] || [ "$AUTO" = "true" ]; then if [ $((H % 3)) -ne 0 ]; then MSG="$MSG [CF-Pages-Skip]"; fi; fi
           git commit -m "$MSG"
           for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
+      - name: Save whale state
+        if: env.SKIP != '1'
+        working-directory: state
+        run: |
+          git config user.name "rononcrypto-bot"
+          git config user.email "rononcrypto@gmail.com"
+          git add whales-state.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Trạng thái cá voi $(date -u +%FT%H:%M)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
           exit 1
