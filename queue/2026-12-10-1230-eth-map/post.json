@@ -10,5 +10,12 @@
     "rononcrypto-eth-4.jpg",
     "rononcrypto-eth-5.jpg"
   ],
-  "approved_note": "Rôn trả lời \"đăng\" lúc 08:17 VN 10/12/2026"
+  "approved_note": "Rôn trả lời \"đăng\" lúc 08:17 VN 10/12/2026",
+  "result": {
+    "id": "614931561701762_122209110206827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-10T05:30:00Z",
+    "at": "2026-12-10T01:18:32.376Z"
+  }
 }
