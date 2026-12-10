@@ -2,12 +2,13 @@
   "type": "photos",
   "caption": "How to read the ETH liquidation map in five steps.\n\n1. Switch the coin to ETH. Within ±10% of price: $12.9M of long liquidations vs $28.6M of shorts, so more ETH short leverage sits above price than long leverage below.\n2. The two boxes on top: nearest short level 1,520 (+1.7%), nearest long level 1,420 (−5.0%).\n3. Scroll up for the largest short level in view: $21.3M at 1,740 (+16.4%).\n4. Scroll down for the largest long level: $39.0M at 1,170 (−21.7%).\n5. Tap a row and the position size calculator uses it as the stop: stop 1,420, 5.00% away, 10.00 USDT at risk → 196.26 USDT position, estimated liquidation 1,353 at 10x.\n\nLevels from the 00:44 UTC scan, Dec 10. A liquidation level is not a price target.\n\nInformation, not investment advice.\n\n#Ethereum #Hyperliquid #LiquidationMap #RiskManagement #CryptoTrading",
   "publish_at": "2026-12-10T05:30:00Z",
-  "approved": false,
+  "approved": true,
   "media": [
     "rononcrypto-eth-1.jpg",
     "rononcrypto-eth-2.jpg",
     "rononcrypto-eth-3.jpg",
     "rononcrypto-eth-4.jpg",
     "rononcrypto-eth-5.jpg"
-  ]
+  ],
+  "approved_note": "Rôn trả lời \"đăng\" lúc 08:17 VN 10/12/2026"
 }
