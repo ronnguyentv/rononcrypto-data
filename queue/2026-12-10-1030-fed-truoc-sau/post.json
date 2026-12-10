@@ -1,0 +1,11 @@
+{
+  "type": "photos",
+  "caption": "Before and after the Fed, on one chart.\n\nAt 2:00 p.m. EST on Dec 9, the Federal Reserve raised the federal funds target range by 1/4 percentage point to 4 to 4-1/4 percent, by a 12-0 vote (slide 1, federalreserve.gov).\n\nSlide 2, the hour before (BTC 18:00 UTC candle on Hyperliquid): open 50,769, high 51,039, close 50,896.\nSlide 3, the decision hour (19:00 UTC): open 50,896, low 49,025, close 49,901.\n\nThe bright bands are liquidation levels from the latest scan. The \"price\" in the readout is where the cursor sits, not the market price.\n\nAfter a macro headline, which hour do you study first: the one before it, or the one after?\n\nInformation, not investment advice.\n\n#Bitcoin #FOMC #Fed #Hyperliquid #LiquidationHeatmap",
+  "publish_at": "2026-12-10T03:30:00Z",
+  "approved": false,
+  "media": [
+    "rononcrypto-fed-1.jpg",
+    "rononcrypto-fed-2.jpg",
+    "rononcrypto-fed-3.jpg"
+  ]
+}
