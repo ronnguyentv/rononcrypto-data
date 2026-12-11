@@ -9,5 +9,12 @@
     "rononcrypto-whale-3.jpg",
     "rononcrypto-whale-4.jpg"
   ],
-  "approved_note": "Rôn trả lời \"đăng\" lúc 08:17 VN 11/12/2026"
+  "approved_note": "Rôn trả lời \"đăng\" lúc 08:17 VN 11/12/2026",
+  "result": {
+    "id": "614931561701762_122209229504827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-11T05:30:00Z",
+    "at": "2026-12-11T01:18:23.588Z"
+  }
 }
