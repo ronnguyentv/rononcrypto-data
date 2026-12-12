@@ -2,6 +2,7 @@
  "type": "text",
  "caption": "Eight trading days into December, US spot Bitcoin ETFs show four days of inflows and four of outflows. Biggest inflow: +$418.1M (Dec 8). Biggest outflow: −$715.6M (Dec 3). Month-to-date net: −$607.3M (SoSoValue data via TFTC, through Dec 10).\n\nWhen daily flows keep flipping sign, which tells you more: one day's headline or the running total?\n\nInformation, not investment advice.",
  "publish_at": "2026-12-12T10:30:00Z",
- "approved": false,
- "media": []
+ "approved": true,
+ "media": [],
+ "approved_note": "Rôn trả lời \"đăng\" lúc 08:14 VN 12/12/2026"
 }

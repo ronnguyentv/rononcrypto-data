@@ -2,9 +2,10 @@
  "type": "reel",
  "caption": "1,522,109 ETH sit in Ethereum's staking exit queue, with a shown wait of 27 days, 13 hours (validatorqueue.com, Dec 12). At a $1,455 mark price, that is about $2.2B. A queue shows who wants to unstake, not who will sell, or when.\n\nForced selling is easier to locate. On the ETH liquidation map (scan 00:44 UTC, Dec 12): $53.6M of long liquidations within 10% below price vs $6.9M of shorts above. Largest level below: $39.7M at 1,370. A liquidation level is not a price target.\n\nInformation, not investment advice.\n#Ethereum #ETH #Staking #Hyperliquid #Liquidations",
  "publish_at": "2026-12-12T13:30:00Z",
- "approved": false,
+ "approved": true,
  "media": [
   "rononcrypto-reel-2026-12-12.mp4"
  ],
- "thumb": "rononcrypto-thumb-2026-12-12.jpg"
+ "thumb": "rononcrypto-thumb-2026-12-12.jpg",
+ "approved_note": "Rôn trả lời \"đăng\" lúc 08:14 VN 12/12/2026"
 }
