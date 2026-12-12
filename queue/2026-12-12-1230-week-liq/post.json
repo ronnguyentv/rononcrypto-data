@@ -1,0 +1,12 @@
+{
+ "type": "photos",
+ "caption": "Week in liquidations: one week of BTC on the liquidation heatmap, in four screens.\n\n1. The 7-day view. Candles are Hyperliquid BTC 1h; bright bands are prices where scanned wallets would be liquidated. Brighter means more size.\n2. Hover the top: the 12/09 18:00 UTC candle, the hour before the Fed decision. High 51,039.\n3. Hover the bottom: the 12/11 15:00 UTC candle. Low 45,652.\n4. Where leverage sits now (update 12:44 AM UTC, Dec 12): $157.8M of long liquidations within 10% below price vs $32.5M of shorts above.\n\nA bright band is not a price target: price can run through it or turn before it.\n\nInformation, not investment advice.\n#Bitcoin #BTC #Hyperliquid #Liquidations #CryptoEducation",
+ "publish_at": "2026-12-12T05:30:00Z",
+ "approved": false,
+ "media": [
+  "rononcrypto-week-1.jpg",
+  "rononcrypto-week-2.jpg",
+  "rononcrypto-week-3.jpg",
+  "rononcrypto-week-4.jpg"
+ ]
+}
