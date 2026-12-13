@@ -7,5 +7,12 @@
     "rononcrypto-reel-2026-12-13.mp4"
   ],
   "thumb": "rononcrypto-thumb-2026-12-13.jpg",
-  "approved_note": "Rôn trả lời \"đăng\" lúc 08:34 VN 13/12/2026"
+  "approved_note": "Rôn trả lời \"đăng\" lúc 08:34 VN 13/12/2026",
+  "result": {
+    "id": "2680350835801879",
+    "kind": "video",
+    "scheduled": true,
+    "publish_at": "2026-12-13T13:30:00Z",
+    "at": "2026-12-13T01:34:41.877Z"
+  }
 }
