@@ -2,6 +2,7 @@
   "type": "text",
   "caption": "Ledger's Taproot flaw, in two numbers from Galaxy Research (Dec 11): 22 Taproot addresses were emptied between Dec 1 and Dec 10, holding about 1.1 BTC. About 52,000 addresses, holding roughly 1,211 BTC, had signed enough times to be exposed.\n\nWhen a wallet flaw is disclosed, which number says more about the risk: what has already been drained, or what is still exposed?\n\nInformation, not investment advice.",
   "publish_at": "2026-12-13T10:30:00Z",
-  "approved": false,
-  "media": []
+  "approved": true,
+  "media": [],
+  "approved_note": "Rôn trả lời \"đăng\" lúc 08:34 VN 13/12/2026"
 }
