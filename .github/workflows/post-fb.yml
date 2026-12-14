@@ -6,7 +6,7 @@ name: Dang Facebook
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: 'publish, publish-day hoặc comments', type: string, default: comments }
+      mode: { description: 'publish, publish-day, comments hoặc inspect', type: string, default: comments }
       dir: { description: 'publish: queue/<thư mục>; publish-day: ngày YYYY-MM-DD', type: string, default: '' }
 permissions:
   contents: write

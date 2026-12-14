@@ -81,6 +81,18 @@ async function publishDir(dir) {
   await writeFile(join(dir, 'post.json'), JSON.stringify(p, null, 2) + '\n');
   console.log(schedule ? 'Đã hẹn giờ' : 'Đã đăng', dir, p.result);
 }
+
+if (mode === 'inspect') {
+  // Kiểm trạng thái và số liệu các bài bot đã đăng (đọc id trong hàng chờ)
+  const ids = (rel || '').split(',').filter(Boolean);
+  for (const id of ids) {
+    const out = { id };
+    for (const f of ['status,published,permalink_url,length,created_time,scheduled_publish_time,is_crossposting_eligible', 'video_insights', 'insights.metric(post_impressions,post_impressions_unique,post_impressions_organic)', 'is_published,permalink_url,created_time,status_type']) {
+      try { out[f.split(/[,.(]/)[0]] = await get(`${id}?fields=${f}`); } catch (e) { out[f.split(/[,.(]/)[0]] = 'ERR ' + e.message.slice(0, 160); }
+    }
+    console.log(JSON.stringify(out));
+  }
+}
 if (mode === 'publish') await publishDir(join(ROOT, rel));
 if (mode === 'publish-day') {
   const q = join(ROOT, 'queue');
