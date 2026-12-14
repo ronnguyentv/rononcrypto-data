@@ -2,11 +2,12 @@
  "type": "photos",
  "caption": "Weekly levels: how to read the BTC liquidation map at the start of a new week, in four screens.\n\n1. Start with the two nearest levels. The nearest short level, 48,250 (+1.2%), holds only $11K. The nearest long level, 47,500 (−0.4%), holds $7.4M. Nearest does not mean biggest.\n2. Scroll the ladder up. The largest short level on the list is 57,250 at +20.1%, with $53.3M. The first sizeable one above price is 50,000 (+4.9%, $17.3M).\n3. Liquidation walls add the levels up: green left of the current price is longs, red on the right is shorts. A taller step means more size stacked at that price.\n4. Long vs short across the scanned wallets: 52.8% long, 47.2% short; 922 long positions vs 637 short.\n\nLevels come from the 00:44 UTC scan on Dec 14 and move as wallets add or pull margin. A liquidation level is not a price target.\n\nInformation, not investment advice.\n\n#Bitcoin #BTC #Hyperliquid #LiquidationMap #CryptoData",
  "publish_at": "2026-12-14T05:30:00Z",
- "approved": false,
+ "approved": true,
  "media": [
   "rononcrypto-levels-1.jpg",
   "rononcrypto-levels-2.jpg",
   "rononcrypto-levels-3.jpg",
   "rononcrypto-levels-4.jpg"
- ]
+ ],
+ "approved_note": "Rôn trả lời đăng lúc 08:12 VN 14/12/2026"
 }

@@ -2,6 +2,7 @@
  "type": "text",
  "caption": "Bitcoin long liquidations this quarter: about $10.2B from Oct 1 to Dec 12, across Binance, Bybit, OKX and Hyperliquid (Coinalyze data, via BSC News, Dec 13). Longs made up roughly 72% of all BTC liquidations in that stretch.\n\nAfter a quarter where almost three of every four forced closes hit longs, which reading of a liquidation map seems more useful: where the next long cluster sits, or how much short size has built up above price?\n\nInformation, not investment advice.",
  "publish_at": "2026-12-14T10:30:00Z",
- "approved": false,
- "media": []
+ "approved": true,
+ "media": [],
+ "approved_note": "Rôn trả lời đăng lúc 08:12 VN 14/12/2026"
 }
