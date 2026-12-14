@@ -73,3 +73,19 @@ jobs:
           git commit -q -m "Trạng thái cá voi $(date -u +%FT%H:%M)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
           exit 1
+      # Bản công khai của liq.json cho liqleve.com: nhánh data, luôn chỉ 1 commit (ghi đè), không ảnh hưởng kho site.
+      # Đọc tại https://raw.githubusercontent.com/ronnguyentv/rononcrypto-data/data/liq.json
+      - name: Publish public snapshot
+        if: env.SKIP != '1'
+        continue-on-error: true
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p pub && cp web/src/data/liq.json pub/liq.json
+          cd pub
+          git init -q -b data
+          git config user.name "rononcrypto-bot"
+          git config user.email "rononcrypto@gmail.com"
+          git add liq.json
+          git commit -q -m "Snapshot $(date -u +%FT%H:%M)"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
