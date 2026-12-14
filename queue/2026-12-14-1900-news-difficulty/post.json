@@ -1,10 +1,17 @@
 {
- "type": "photos",
- "caption": "Bitcoin's mining difficulty fell 7.18% at the Dec 12 adjustment (block 979,776), from 145.09T to 134.68T. Difficulty resets every 2,016 blocks to keep blocks near 10 minutes apart; a drop follows a stretch of slower blocks, usually a sign that hashrate fell. Miners still running now earn more BTC per unit of hashrate.\n\nSource: mempool.space.\nInformation, not investment advice.\n\n#Bitcoin #BitcoinMining #Hashrate",
- "publish_at": "2026-12-14T12:00:00Z",
- "approved": true,
- "media": [
-  "news3-difficulty.jpg"
- ],
- "approved_note": "Rôn trả lời đăng lúc 09:41 14/12/2026 (VN)"
+  "type": "photos",
+  "caption": "Bitcoin's mining difficulty fell 7.18% at the Dec 12 adjustment (block 979,776), from 145.09T to 134.68T. Difficulty resets every 2,016 blocks to keep blocks near 10 minutes apart; a drop follows a stretch of slower blocks, usually a sign that hashrate fell. Miners still running now earn more BTC per unit of hashrate.\n\nSource: mempool.space.\nInformation, not investment advice.\n\n#Bitcoin #BitcoinMining #Hashrate",
+  "publish_at": "2026-12-14T12:00:00Z",
+  "approved": true,
+  "media": [
+    "news3-difficulty.jpg"
+  ],
+  "approved_note": "Rôn trả lời đăng lúc 09:41 14/12/2026 (VN)",
+  "result": {
+    "id": "614931561701762_122209573328827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-14T12:00:00Z",
+    "at": "2026-12-14T02:42:15.379Z"
+  }
 }
