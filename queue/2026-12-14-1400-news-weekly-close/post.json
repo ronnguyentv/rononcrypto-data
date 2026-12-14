@@ -2,8 +2,9 @@
  "type": "photos",
  "caption": "Bitcoin closed last week higher for the first time in ten weeks. On Hyperliquid's BTC perpetual, the Dec 13 daily close was $47,574, about 2.5% above the Dec 6 close of $46,405, after nine straight weekly declines since mid-October.\n\nOne green week does not change the picture on its own: the weekly chart still shows lower highs since October.\n\nSource: Hyperliquid candle data. Chart: TradingView.\nInformation, not investment advice.\n\n#Bitcoin #BTC #CryptoMarket",
  "publish_at": "2026-12-14T07:00:00Z",
- "approved": false,
+ "approved": true,
  "media": [
   "news1-weekly.jpg"
- ]
+ ],
+ "approved_note": "Rôn trả lời đăng lúc 09:41 14/12/2026 (VN)"
 }
