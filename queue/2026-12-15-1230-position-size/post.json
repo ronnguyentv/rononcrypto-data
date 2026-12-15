@@ -1,0 +1,12 @@
+{
+  "type": "photos",
+  "caption": "Position size, in four screens of the calculator. Same account (1,000 USDT), same 1% risk (10 USDT), same example BTC long from 47,573 (Monday's open, Hyperliquid daily candle). Only the stop changes.\n\n1. Stop 47,097, 1.00% away: position 909.04 USDT.\n2. Stop 46,384, 2.50% away: 384.90 USDT.\n3. Stop 45,020, 5.37% away (Monday's low): 183.02 USDT.\n4. The formula on the page: size = (balance × risk %) ÷ (stop distance % + fees).\n\nA wider stop means a smaller position, not a bigger risk. Do you pick the stop first, or the size?\n\nInformation, not investment advice.\n\n#Bitcoin #RiskManagement #CryptoTrading",
+  "publish_at": "2026-12-15T05:30:00Z",
+  "approved": false,
+  "media": [
+    "rononcrypto-size-1.jpg",
+    "rononcrypto-size-2.jpg",
+    "rononcrypto-size-3.jpg",
+    "rononcrypto-size-4.jpg"
+  ]
+}
