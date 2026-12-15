@@ -9,5 +9,12 @@
     "rononcrypto-size-3.jpg",
     "rononcrypto-size-4.jpg"
   ],
-  "approved_note": "Rôn trả lời đăng lúc 08:45 15/12/2026 (VN)"
+  "approved_note": "Rôn trả lời đăng lúc 08:45 15/12/2026 (VN)",
+  "result": {
+    "id": "614931561701762_122209669232827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-15T05:30:00Z",
+    "at": "2026-12-15T01:45:50.713Z"
+  }
 }
