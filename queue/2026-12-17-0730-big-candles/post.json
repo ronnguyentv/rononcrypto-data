@@ -3,5 +3,12 @@
   "caption": "Four of the last eight daily candles on Hyperliquid's BTC perpetual moved more than 3%: +6.57% (Dec 9), −6.99% (Dec 10), −3.90% (Dec 14) and −3.15% (Dec 15). The other four stayed within ±1.4%.\n\nWhen you size a position, do you plan around the average day or the worst day of the last two weeks? And where does your stop sit relative to a −7% day?\n\nSource: Hyperliquid daily candles (changes computed).\nInformation, not investment advice.",
   "publish_at": "2026-12-17T00:30:00Z",
   "approved": true,
-  "approved_note": "Rôn trả lời: không bỏ bài 07:30, đăng (16/12/2026 ~09:00 VN)"
+  "approved_note": "Rôn trả lời: không bỏ bài 07:30, đăng (16/12/2026 ~09:00 VN)",
+  "result": {
+    "id": "614931561701762_122209770098827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-17T00:30:00Z",
+    "at": "2026-12-16T02:01:12.861Z"
+  }
 }
