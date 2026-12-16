@@ -2,8 +2,9 @@
   "type": "photos",
   "caption": "Crypto liquidations over the past 24 hours: $509.38M, of which $326.41M longs and $182.97M shorts (64.1% long). The largest single order: $10.58M, a BTC-USD long on Hyperliquid at $44,620.\n\nFor futures traders: a long-heavy liquidation day is leverage on one side being closed out. It does not say where price goes next.\n\nSource: CoinGlass (snapshot Dec 16, ~08:15 Vietnam time).\nInformation, not investment advice.\n\n#Bitcoin #Liquidations #CryptoMarket",
   "publish_at": "2026-12-16T03:00:00Z",
-  "approved": false,
+  "approved": true,
   "media": [
     "news-liquidations.jpg"
-  ]
+  ],
+  "approved_note": "Rôn trả lời đăng lúc 08:58 16/12/2026 (VN)"
 }

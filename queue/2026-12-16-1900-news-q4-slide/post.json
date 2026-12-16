@@ -2,8 +2,9 @@
   "type": "photos",
   "caption": "Bitcoin opened Oct 1 at $83,607 and closed Dec 15 at $44,279 on Hyperliquid's daily candles: −47.04%. CoinDesk reports Q4 is on track to be Bitcoin's worst fourth quarter on record.\n\nFor futures traders: a move of this size since Oct 1 is why funding and liquidation levels are worth checking before sizing a position.\n\nSource: Hyperliquid candles (change computed), CoinDesk. Chart: TradingView.\nInformation, not investment advice.\n\n#Bitcoin #BTC #CryptoMarket",
   "publish_at": "2026-12-16T12:00:00Z",
-  "approved": false,
+  "approved": true,
   "media": [
     "news-q4-slide.jpg"
-  ]
+  ],
+  "approved_note": "Rôn trả lời đăng lúc 08:58 16/12/2026 (VN)"
 }
