@@ -9,5 +9,12 @@
     "rononcrypto-funding-3.jpg",
     "rononcrypto-funding-4.jpg"
   ],
-  "approved_note": "Rôn trả lời đăng lúc 08:58 16/12/2026 (VN)"
+  "approved_note": "Rôn trả lời đăng lúc 08:58 16/12/2026 (VN)",
+  "result": {
+    "id": "614931561701762_122209769042827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-16T05:30:00Z",
+    "at": "2026-12-16T01:59:30.092Z"
+  }
 }

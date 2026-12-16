@@ -6,5 +6,12 @@
   "media": [
     "news-liquidations.jpg"
   ],
-  "approved_note": "Rôn trả lời đăng lúc 08:58 16/12/2026 (VN)"
+  "approved_note": "Rôn trả lời đăng lúc 08:58 16/12/2026 (VN)",
+  "result": {
+    "id": "614931561701762_122209768844827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-16T03:00:00Z",
+    "at": "2026-12-16T01:59:24.230Z"
+  }
 }
