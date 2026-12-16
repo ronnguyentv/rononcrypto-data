@@ -1,0 +1,12 @@
+{
+  "type": "photos",
+  "caption": "BTC funding on Hyperliquid is negative: −0.0006% per hour (−5.7% annualized), while 117 of 179 perpetuals still pay positive funding. Negative means shorts pay longs; positive means longs pay shorts.\n\nSwipe: 1) summary cards, 2) BTC vs ETH rows, 3) the Negative funding filter (62 of 179), 4) how to read the table.\n\nFunding describes who pays right now. It is not a price target or a signal.\nScreenshots: rononcrypto.com funding page, Dec 16, 08:05 Vietnam time.\nInformation, not investment advice.\n\n#Bitcoin #Funding #Hyperliquid #CryptoTrading",
+  "publish_at": "2026-12-16T05:30:00Z",
+  "approved": false,
+  "media": [
+    "rononcrypto-funding-1.jpg",
+    "rononcrypto-funding-2.jpg",
+    "rononcrypto-funding-3.jpg",
+    "rononcrypto-funding-4.jpg"
+  ]
+}
