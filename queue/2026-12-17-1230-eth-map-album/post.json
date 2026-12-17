@@ -9,5 +9,12 @@
     "rononcrypto-ethmap-3.jpg",
     "rononcrypto-ethmap-4.jpg"
   ],
-  "approved_note": "Rôn trả lời đăng lúc 08:15 17/12/2026 (VN)"
+  "approved_note": "Rôn trả lời đăng lúc 08:15 17/12/2026 (VN)",
+  "result": {
+    "id": "614931561701762_122209885388827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-17T05:30:00Z",
+    "at": "2026-12-17T01:15:46.264Z"
+  }
 }

@@ -3,5 +3,12 @@
   "caption": "Bitcoin's Dec 16 daily candle on Hyperliquid (UTC): low 42,489, high 45,216. That is a 6.42% range, yet the close finished only −0.57% from the open.\n\nA wide range with a small body means price travelled far and came back, and leveraged positions can be liquidated on the way even when the close looks calm.\n\nWhen you read a daily candle, what do you check first: the close or the range?\n\nSource: Hyperliquid candles (computed).\nInformation, not investment advice.",
   "publish_at": "2026-12-17T10:30:00Z",
   "approved": true,
-  "approved_note": "Rôn trả lời đăng lúc 08:15 17/12/2026 (VN)"
+  "approved_note": "Rôn trả lời đăng lúc 08:15 17/12/2026 (VN)",
+  "result": {
+    "id": "614931561701762_122209885586827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-17T10:30:00Z",
+    "at": "2026-12-17T01:15:52.180Z"
+  }
 }
