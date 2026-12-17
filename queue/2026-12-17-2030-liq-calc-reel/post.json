@@ -2,9 +2,10 @@
   "type": "reel",
   "caption": "ETH fell 15.3% from the Dec 9 high (1,540) to the Dec 16 low (1,304) on Hyperliquid's daily candles. For a hypothetical 10x long opened at 1,540, the estimated liquidation price is 1,394 (9.50% below entry, 0.5% maintenance margin); ETH's Dec 14 daily low was 1,365. At 20x it is 1,471, only 4.50% away.\n\nHigher leverage pulls liquidation closer. A hypothetical calculation, not a signal.\n\nChart: TradingView.\nInformation, not investment advice.\n\n#Ethereum #Leverage #Liquidation #RiskManagement",
   "publish_at": "2026-12-17T13:30:00Z",
-  "approved": false,
+  "approved": true,
   "media": [
     "rononcrypto-reel-2026-12-17.mp4"
   ],
-  "thumb": "rononcrypto-thumb-2026-12-17.jpg"
+  "thumb": "rononcrypto-thumb-2026-12-17.jpg",
+  "approved_note": "Rôn trả lời đăng lúc 08:15 17/12/2026 (VN)"
 }

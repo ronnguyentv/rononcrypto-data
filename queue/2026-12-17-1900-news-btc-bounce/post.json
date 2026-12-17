@@ -2,8 +2,9 @@
   "type": "photos",
   "caption": "Bitcoin is back near 44,600 on the 1-hour chart (last candle close 44,624, +0.70%) after sliding below 43,000 on Wednesday. U.S. spot bitcoin ETFs recorded $250.8M of outflows on Dec 15 (Farside).\n\nFor futures traders: a rebound does not change where leveraged positions sit. The liquidation map shows that.\n\nSource: TradingView, Farside Investors.\nInformation, not investment advice.\n\n#Bitcoin #BTC #CryptoMarket",
   "publish_at": "2026-12-17T12:00:00Z",
-  "approved": false,
+  "approved": true,
   "media": [
     "news-btc.jpg"
-  ]
+  ],
+  "approved_note": "Rôn trả lời đăng lúc 08:15 17/12/2026 (VN)"
 }
