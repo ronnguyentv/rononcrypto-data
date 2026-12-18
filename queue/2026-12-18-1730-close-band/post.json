@@ -2,5 +2,6 @@
   "type": "text",
   "caption": "Bitcoin's last seven daily closes on Hyperliquid (Dec 11–17, UTC) ranged from 44,026 (Dec 16) to 47,607 (Dec 12), an 8.13% band. The Dec 17 close, 44,828, sits 5.84% below the top of that band.\n\nCloses smooth out what happened in between. When you place a stop, do you anchor it to the last close or to the range of the last week?\n\nSource: Hyperliquid daily candles (computed).\nInformation, not investment advice.",
   "publish_at": "2026-12-18T10:30:00Z",
-  "approved": false
+  "approved": true,
+  "approved_note": "Rôn trả lời đăng lúc 08:54 18/12/2026 (VN)"
 }

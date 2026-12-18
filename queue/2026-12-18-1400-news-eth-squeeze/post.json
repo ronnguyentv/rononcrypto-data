@@ -2,8 +2,9 @@
   "type": "photos",
   "caption": "Ether's Dec 17 daily candle on Hyperliquid ran 11.28% from low (1,355.3) to high (1,508.2) and closed +5.67% (1,360.0 → 1,437.1). CoinGlass counted $223.7M of liquidations across the crypto market in the 24 hours to 18:00 UTC, 87% of it shorts ($193.9M).\n\nFor futures traders: a squeeze clears shorts above price; the liquidation map shows what is left. Not a price signal.\n\nSource: Hyperliquid candles (computed), CoinGlass via CryptoTimes. Chart: TradingView.\nInformation, not investment advice.\n\n#Ethereum #CryptoMarket #Liquidations",
   "publish_at": "2026-12-18T07:00:00Z",
-  "approved": false,
+  "approved": true,
   "media": [
     "news-eth-1.jpg"
-  ]
+  ],
+  "approved_note": "Rôn trả lời đăng lúc 08:54 18/12/2026 (VN)"
 }
