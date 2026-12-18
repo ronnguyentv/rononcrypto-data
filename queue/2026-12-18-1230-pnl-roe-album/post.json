@@ -9,5 +9,12 @@
     "rononcrypto-roe-3.jpg",
     "rononcrypto-roe-4.jpg"
   ],
-  "approved_note": "Rôn trả lời đăng lúc 08:54 18/12/2026 (VN)"
+  "approved_note": "Rôn trả lời đăng lúc 08:54 18/12/2026 (VN)",
+  "result": {
+    "id": "614931561701762_122209979468827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-18T05:30:00Z",
+    "at": "2026-12-18T01:54:53.953Z"
+  }
 }
