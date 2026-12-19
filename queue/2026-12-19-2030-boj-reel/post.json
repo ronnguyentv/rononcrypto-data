@@ -2,9 +2,10 @@
   "type": "reel",
   "caption": "The Bank of Japan's Dec 18 statement: it will encourage the overnight call rate to stay at around 1.5%, decided by a 7–2 vote (effective Dec 21). The same day, bitcoin's daily candle on Hyperliquid ran 5.47% from low to high and closed +2.00%.\n\nThen the liquidation heatmap and map on RonOnCrypto (Hyperliquid positions, scan 12:45 AM UTC, Dec 19): $96.8M of long liquidations within ±10% of the mark price vs $43.0M of shorts. Nearest short level 46,500 (+0.6%), nearest long level 45,250 (−2.1%).\n\nA liquidation level is not a price target.\n\nSources: Bank of Japan statement, Hyperliquid candles (computed). Chart: TradingView.\nInformation, not investment advice.\n\n#Bitcoin #BankOfJapan #Liquidation #FuturesTrading",
   "publish_at": "2026-12-19T13:30:00Z",
-  "approved": false,
+  "approved": true,
   "media": [
     "rononcrypto-reel-2026-12-19.mp4"
   ],
-  "thumb": "rononcrypto-thumb-2026-12-19.jpg"
+  "thumb": "rononcrypto-thumb-2026-12-19.jpg",
+  "approved_note": "Rôn trả lời đăng lúc 08:23 19/12/2026 (VN)"
 }

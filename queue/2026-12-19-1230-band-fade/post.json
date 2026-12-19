@@ -2,11 +2,12 @@
   "type": "photos",
   "caption": "Week in liquidations: how a band of leverage appears and fades on the heatmap, in four screens.\n\n1. The 30-day view on RonOnCrypto (recording began Oct 31). Bright bands are prices where many positions wait to be liquidated.\n2. Switch to 7 days and hover an hour. Dec 15, 16:00 UTC: BTC 1h candle O 45,038, H 45,197, L 44,764, C 44,969, and the band at $47,500 holds 44.2 BTC.\n3. The same band on Dec 17, 20:00 UTC: 4.6 BTC.\n4. The current scan (12:45 AM UTC, Dec 19): $96.8M of long liquidations within 10% of the mark price vs $43.0M of shorts. Nearest short level 46,500 (+0.6%), nearest long level 45,250 (−2.1%).\n\nBands change as wallets add or close positions. A liquidation level is not a price target.\n\nInformation, not investment advice.\n\n#Bitcoin #BTC #Hyperliquid #Liquidations #CryptoData",
   "publish_at": "2026-12-19T05:30:00Z",
-  "approved": false,
+  "approved": true,
   "media": [
     "rononcrypto-month-1.jpg",
     "rononcrypto-month-2.jpg",
     "rononcrypto-month-3.jpg",
     "rononcrypto-month-4.jpg"
-  ]
+  ],
+  "approved_note": "Rôn trả lời đăng lúc 08:23 19/12/2026 (VN)"
 }
