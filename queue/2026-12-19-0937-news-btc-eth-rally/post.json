@@ -7,5 +7,12 @@
   "media": [
     "news-btc.jpg",
     "news-eth.jpg"
-  ]
+  ],
+  "result": {
+    "id": "614931561701762_122210077454827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-19T02:37:00Z",
+    "at": "2026-12-19T02:18:54.212Z"
+  }
 }
