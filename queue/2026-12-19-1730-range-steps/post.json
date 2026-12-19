@@ -3,5 +3,12 @@
   "caption": "Bitcoin's last five full daily candles on Hyperliquid (Dec 14–18, UTC) each ran more than 5% from low to high: 6.62%, 5.68%, 6.42%, 5.97% and 5.47%. The three days before them ran 3.91%, 2.85% and 2.72%.\n\nWhen daily ranges step up like this, what do you change first: position size, stop distance, or both?\n\nSource: Hyperliquid daily candles (computed).\nInformation, not investment advice.",
   "publish_at": "2026-12-19T10:30:00Z",
   "approved": true,
-  "approved_note": "Rôn trả lời đăng lúc 08:23 19/12/2026 (VN)"
+  "approved_note": "Rôn trả lời đăng lúc 08:23 19/12/2026 (VN)",
+  "result": {
+    "id": "614931561701762_122210073848827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-19T10:30:00Z",
+    "at": "2026-12-19T01:24:01.444Z"
+  }
 }

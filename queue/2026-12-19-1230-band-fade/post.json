@@ -9,5 +9,12 @@
     "rononcrypto-month-3.jpg",
     "rononcrypto-month-4.jpg"
   ],
-  "approved_note": "Rôn trả lời đăng lúc 08:23 19/12/2026 (VN)"
+  "approved_note": "Rôn trả lời đăng lúc 08:23 19/12/2026 (VN)",
+  "result": {
+    "id": "614931561701762_122210073836827930",
+    "kind": "post",
+    "scheduled": true,
+    "publish_at": "2026-12-19T05:30:00Z",
+    "at": "2026-12-19T01:23:59.039Z"
+  }
 }
