@@ -1,0 +1,12 @@
+{
+  "type": "photos",
+  "caption": "Multi-timeframe RSI + Baseline, in four screens.\n\n1. One table, 12 timeframes. BTC/USDT: 6 of 12 above the Baseline, 6 of 12 below.\n2. Middle rows: 1 hour RSI 55.6, below the Baseline. 2 hours RSI 60.2 and 4 hours RSI 59.8, both above it.\n3. Long rows: 1 day RSI 37.7 sits above its Baseline, while 3 days (RSI 23.3) and 1 week (RSI 27.9) sit below theirs.\n4. Same tool, other pair: ETH/USDT shows 9 of 12 above the Baseline, 3 of 12 below.\n\nThe question the table answers: do the lower and higher timeframes agree? The page's own note: when they disagree, the market is choppy.\n\nReference data, not a signal.\nInformation, not investment advice.\n\n#Bitcoin #RSI #Futures #TechnicalAnalysis",
+  "publish_at": "2026-12-20T05:30:00Z",
+  "approved": false,
+  "media": [
+    "rsi-1.jpg",
+    "rsi-2.jpg",
+    "rsi-3.jpg",
+    "rsi-4.jpg"
+  ]
+}

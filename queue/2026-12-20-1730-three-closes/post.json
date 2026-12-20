@@ -1,0 +1,7 @@
+{
+  "type": "text",
+  "caption": "Three green daily closes in a row on Hyperliquid (Dec 17–19, UTC).\nBTC: +1.82%, +2.00%, +2.92%. Dec 16 close to Dec 19 close: +6.89%.\nETH: +5.67%, +5.47%, +3.16%. Same stretch: +14.98%.\n\nSame direction, about twice the size. At equal leverage, the bigger mover also changes your distance to liquidation faster.\n\nWhen two coins move together, which do you check first: the percent move or the distance to liquidation?\n\nSource: Hyperliquid daily candles (computed).\nInformation, not investment advice.",
+  "publish_at": "2026-12-20T10:30:00Z",
+  "approved": false,
+  "media": []
+}
