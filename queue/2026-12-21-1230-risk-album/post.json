@@ -1,0 +1,12 @@
+{
+  "type": "photos",
+  "caption": "Monday check: from a liquidation level to a stop, in four screens (BTC on Hyperliquid, scan 12:45 AM UTC, Dec 21).\n\n1. Mark price $45,897. Within ±10%: $30.9M of long liquidations vs $25.9M of shorts. Nearest short level 46,750 (+1.9%), nearest long level 45,750 (−0.3%).\n2. The ladder around price. Tap a row to pick it; here 45,250 ($1.7M, −1.4%).\n3. The calculator takes that row as the stop: $1,000 balance, 1% risk = 10.00 USDT at risk, stop distance 1.41% → position size 662.70 USDT.\n4. The walls chart and the long/short split: 49.1% long vs 50.9% short, 945 long vs 603 short positions.\n\nA liquidation level is not a price target. A calculation tool, not a trade recommendation.\n\nSource: rononcrypto.com liquidation map and position size calculator.\nInformation, not investment advice.\n\n#Bitcoin #Hyperliquid #LiquidationMap #RiskManagement",
+  "publish_at": "2026-12-21T05:30:00Z",
+  "approved": false,
+  "media": [
+    "rononcrypto-risk-1.jpg",
+    "rononcrypto-risk-2.jpg",
+    "rononcrypto-risk-3.jpg",
+    "rononcrypto-risk-4.jpg"
+  ]
+}
